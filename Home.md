@@ -1,6 +1,6 @@
 # TurtleIutv
 <p align="center">
-  <img width="450" height="450" src="https://github.com/kandjiabdou/turtleiutv/-/raw/master/sample.png">
+  <img width="450" height="450" src="https://raw.githubusercontent.com/kandjiabdou/turtleiutv/master/sample.png">
 </p>
 Fork of Turtle package mobilechelonian <https://github.com/takluyver/mobilechelonian>.
 
