@@ -92,6 +92,12 @@ down()
 setColor("green")
 # change la couleur du stylo.
 ```
+- `setRandomColor()` : change la couleur du stylo avec une nouvelle couleur prise au hasard.
+
+Exemple :
+```py
+setRandomColor()
+```
 - `setSize(taille)` : Règle l'épaisseur de la ligne du stylo avec la nouvelle valeur `taille` passée en paramètre. Exemple :
 ```py
 setSize(8)
@@ -100,10 +106,36 @@ setSize(8)
 
 ### Coloriage de figures
 
-- `begin_fill(couleurRemplissage,couleurTrait)` : À appeler juste avant de dessiner une forme à remplir. Exemple :
+- `begin_fill()` : À appeler juste avant de dessiner une forme à remplir et prend deux paramètres optionnels.
+` - borderColor` : la couleur de la bordure de la figure coloriée.
+` - fillColor` : la couleur de de remplissage de la figure coloriée.
+
+Exemple d'utilisation :
+
 ```py
+# Par défaut la couleur de la bordure et la celle de remplissage de la figure sont les mêmes
+begin_fill()
+
+# la bordure en 'green' (vert), et la couleur de remplissage 'fillColor' est la couleur du trait de la tortue
+begin_fill("green")
+
+# Pour dessiner une figure coloriée en noir et le trait en rouge.
 begin_fill("red","black")
-# Pour dessiner une figure colorée en rouge et le trait en noir.
+
+# bordure sera en vert, fillColor => couleur du trait de la tortue
+begin_fill(borderColor = "green")
+
+# fillColor => figure est remplie en rouge et la bordure a la même couleur que celle du trait de la tortue, 
+begin_fill(fillColor = "red")
+
+# Pour dessiner une figure coloriée en jaune et le trait en bleu.
+begin_fill(fillColor = "yellow", borderColor = "blue")
+
+# bordure en vert, fillColor en rouge
+begin_fill("red", borderColor = "green")
+
+# bordure en rouge, fillColor en vert
+begin_fill("red", fillColor = "green")
 ```
 - `end_fill()` : Arrête le processus de coloration de figures. Exemple :
 ```py
