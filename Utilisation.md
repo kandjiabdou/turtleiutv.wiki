@@ -144,7 +144,7 @@ backward(300)
 home()
 ```
 <p align="center">
-  <img width="500" height="500" src="https://github.com/kandjiabdou/turtleiutv/-/raw/master/sample.png">
+  <img width="500" height="500" src="https://raw.githubusercontent.com/kandjiabdou/turtleiutv/master/sample.png">
 </p>
 
 ## Voir le notebook d'exemple sur binder
