@@ -1,8 +1,12 @@
 # TurtleIutv
+
+Fork of Turtle package [mobilechelonian](https://github.com/takluyver/mobilechelonian).
+
 <p align="center">
   <img width="450" height="450" src="https://raw.githubusercontent.com/kandjiabdou/turtleiutv/master/sample.png">
 </p>
-Fork of Turtle package mobilechelonian <https://github.com/takluyver/mobilechelonian>.
+
+This extension was made as part of a 3-month internship at the iut of villetaneuse under the supervision of [M. Lacroix](https://github.com/mathieuLacroix).
 
 *"Nevertheless... the turtle moves!"* - Small Gods, by Terry Pratchett
 
